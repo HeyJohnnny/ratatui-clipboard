@@ -1,4 +1,4 @@
-# ratatui-demo
+# ratatui-clipboard
 [Ratatui]: https://ratatui.rs
 
 ## License
